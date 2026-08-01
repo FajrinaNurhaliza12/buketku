@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "890906302670",
+    "project_id": "buketku",
+    "storage_bucket": "buketku.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890906302670:android:d18db9da8a529535c0189f",
+        "android_client_info": {
+          "package_name": "com.fajrinanurhaliza.buketku_jmp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "890906302670-omlnog71ullnl6frfj8l10ppqpu3vm7k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fajrinanurhaliza.buketku_jmp",
+            "certificate_hash": "4482e326d300163da6da00bb734eb0a271c86810"
+          }
+        },
+        {
+          "client_id": "890906302670-og7it3u0auur6dakhp30ncuftssrta5h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAiyL9YC5aWXJXu12N0S2FzvEfEP4600E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "890906302670-og7it3u0auur6dakhp30ncuftssrta5h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "890906302670-p6mb664mv2qv8qfatk7gjpd7976hj195.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.fajrinanurhaliza.buketkuJmp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
